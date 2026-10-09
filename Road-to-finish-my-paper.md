@@ -1,3 +1,8 @@
+## Oct XXX 2026
+
+- WINS
+* BVOC emission outputs done: avoid double-counting biomass burning emissions + bypass isoprene diurnal cycle adjustments for ISOP
+
 
 ## Oct 7th 2026
 
@@ -13,4 +18,3 @@
    - Babysitting simulations
    - Run post processing scripts
    - Introduction first draft 
-   - 
