@@ -1,7 +1,11 @@
-## Oct XXX 2026
+## Oct 13th 2026
 
 - WINS
 * BVOC emission outputs done: avoid double-counting biomass burning emissions + bypass isoprene diurnal cycle adjustments for ISOP
+* All run done!
+* Checked equilibrium of CTRL_FUT: no need
+
+
 
 
 ## Oct 7th 2026
