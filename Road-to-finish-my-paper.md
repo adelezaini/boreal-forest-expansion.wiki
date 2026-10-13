@@ -3,7 +3,7 @@
 - WINS
 * BVOC emission outputs done: avoid double-counting biomass burning emissions + bypass isoprene diurnal cycle adjustments for ISOP
 * All run done!
-* Checked equilibrium of CTRL_FUT: no need
+* Checked equilibrium of CTRL_FUT: no need to run an additional spinup
 
 
 
