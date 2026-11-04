@@ -7,6 +7,9 @@
 ### NOT WINS
 - after the artefact correction, there is basically no signal surviving the aerosol cloud interaction :((( so I need to change the story
 
+### IN PROGRESS
+- solving MEGAN GAMMA attribution through new runs
+
 ### TO DO NEXT
 - extending the (nudged) simulations for another 10 years
 - changing the design of removing the artefact, in a cleaner way
